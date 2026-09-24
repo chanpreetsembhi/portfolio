@@ -139,7 +139,7 @@ export const projects: Project[] = [
     title: "Notivra Web App",
     desc: "Development of a flexible and highly customizable design system using Vue.js for front-end and Figma for design collaboration.",
     code: "https://github.com/chanpreetsembhi/notivra",
-    link: "https://notivra-notes.vercel.app",
+    link: "https://notivras.vercel.app/",
   },
   {
     img: "/projects/e-card.jpg",
