@@ -142,6 +142,13 @@ export const projects: Project[] = [
     link: "https://notivra-notes.vercel.app/",
   },
   {
+    img: "/projects/grivomart.jpg",
+    title: "GrivoMart Mobile Template",
+    desc: "A clean, responsive HTML mobile template built with Tailwind CSS and daisyUI, featuring ready-to-use, customizable components for fast app and web development.",
+    code: "https://github.com/chanpreetsembhi/",
+    link: "https://grivomart.vercel.app/",
+  },
+  {
     img: "/projects/e-card.jpg",
     title: "Online Visting Card",
     desc: "Development of a flexible and highly customizable design system using Html, Tailwind Css for front-end and Figma for design collaboration.",
