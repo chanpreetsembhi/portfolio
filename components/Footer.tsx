@@ -18,7 +18,7 @@ const Footer = () => {
       <div className="border-t border-neutral-200 dark:border-neutral-800 pt-5 flex flex-col md:flex-row items-center justify-between gap-3">
         {/* Copyright */}
         <p className="text-xs text-neutral-400 dark:text-neutral-600 order-2 md:order-1">
-          &copy; 2026{" "}
+          &copy; 2027{" "}
           <span className="text-neutral-600 dark:text-neutral-400 font-medium">
             Chanpreet Singh
           </span>{" "}

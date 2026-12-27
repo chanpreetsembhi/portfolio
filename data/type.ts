@@ -48,6 +48,11 @@ export interface Project {
   link: string;
 }
 
+export interface Graphic {
+  img: string;
+  title: string;
+}
+
 // Contact Page
 export interface ContactLink {
   icon: IconType;

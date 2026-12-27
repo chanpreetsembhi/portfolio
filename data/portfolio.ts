@@ -18,6 +18,7 @@ import {
   Experience,
   Language,
   Project,
+  Graphic,
   FeaturedProject,
   Stack,
   Stats,
@@ -163,6 +164,21 @@ export const projects: Project[] = [
     link: "https://chanpreetsembhi.github.io/fast-food",
   },
 ];
+
+export const graphics: Graphic[] = [
+  {
+    img: "/projects/nanak-card.png",
+    title: "Nanak Appliances"
+  },
+  {
+    img: "/projects/carnation-card.png",
+    title: "Carnation Heaven"
+  },
+  {
+    img: "/projects/saveon-card.png",
+    title: "SaveOn Real Estate"
+  },
+]
 
 // Contact Page
 export const contactLinks: ContactLink[] = [
